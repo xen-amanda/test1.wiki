@@ -12,3 +12,4 @@ My best test wiki ever
 ```
 
 
+[Storage classes](https://github.com/xen-amanda/test1/blob/master/README.md)
